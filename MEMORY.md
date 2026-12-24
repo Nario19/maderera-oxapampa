@@ -1,0 +1,12 @@
+# Historial de decisiones de Maderera Oxapampa
+
+Registra decisiones importantes del usuario en orden cronológico. Conserva las anteriores e indica qué decisión reemplaza cada cambio. Las propuestas técnicas viven en [planificación](planificacion/README.md).
+
+| ID | Fecha | Decisión del usuario | Consecuencia |
+| --- | --- | --- | --- |
+| D001 | 2026-12-23 | Crear una landing minimalista y sobria para Maderera Oxapampa, con el afiche y las dos referencias interactivas como guía. | Priorizar imágenes de producto y una interfaz sencilla. |
+| D002 | 2026-12-23 | Permitir cotizar desde el inicio. | El selector y la solicitud deben funcionar en la portada. |
+| D003 | 2026-12-23 | Usar Next.js. | Preparar el proyecto con ese framework en el primer sprint técnico. |
+| D004 | 2026-12-23 | Documentar antes de implementar y trabajar por sprints, con reglas, memoria y skills reutilizables. | Mantener AGENTS.md vinculado a esta memoria y actualizar el avance por fase. |
+| D005 | 2026-12-23 | Incluir la subida del proyecto a un repositorio Git en la planificación. | Prever la primera subida en S1. El proveedor, la URL y la visibilidad quedan por definir. |
+| D006 | 2026-12-23 | Usar el MVP HTML aprobado como base e iniciar el desarrollo. | Conservar mvp.html como referencia y trasladar su diseño e interacción a Next.js. |
