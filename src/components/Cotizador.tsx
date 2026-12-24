@@ -9,6 +9,7 @@ export type Partida = {
   ayuda: boolean;
 };
 type Props = {
+  ejemplo: string;
   producto: number;
   pedido: Partida[];
   actualizar: (lista: Partida[]) => void;
@@ -24,6 +25,7 @@ function describir(p: Partida) {
     .join("\n");
 }
 export default function Cotizador({
+  ejemplo,
   producto,
   pedido,
   actualizar,
@@ -92,7 +94,11 @@ export default function Cotizador({
         </label>
         <label>
           {detalle} (opcional)
-          <textarea name="notas" rows={3} defaultValue={previo?.notas} />
+          <textarea
+            name="notas"
+            rows={3}
+            defaultValue={previo?.notas ?? ejemplo}
+          />
         </label>
         <label>
           <input

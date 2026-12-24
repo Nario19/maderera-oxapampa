@@ -67,8 +67,11 @@ npx.cmd create-next-app@latest oxapampa-base --ts --tailwind --eslint --app --sr
 
 ## S5 · Contenido y contacto
 
-- [ ] Integrar catálogo, historia, proyectos verificados y datos de contacto revisados.
-- [ ] Conectar «Cotizar algo similar» al formulario existente. Añadir metadatos locales y textos alternativos.
+- [x] Integrar catálogo, historia y contacto según el afiche.
+- [x] Conectar «Cotizar algo similar» al formulario existente. Añadir metadatos locales y textos alternativos.
+- [ ] Confirmar datos de contacto e incorporar fotografías verificadas de proyectos reales.
+
+2026-12-23 · En curso. Se verificaron los cinco ejemplos ilustrados, la categoría y descripción precargadas, la solicitud mixta y la ausencia de desborde horizontal a 360, 1024 y 1440 px. Pasaron ESLint, TypeScript y la compilación de producción.
 
 **Cierre** — Cada acceso conserva el producto esperado y los datos públicos coinciden con la información validada.
 
