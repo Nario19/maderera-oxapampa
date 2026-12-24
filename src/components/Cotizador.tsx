@@ -1,3 +1,11 @@
+import {
+  Copy,
+  Check,
+  Pencil,
+  Trash2,
+  CirclePlus,
+  ClipboardList,
+} from "lucide-react";
 import { useState, useRef } from "react";
 import { productos } from "@/data/productos";
 
@@ -44,7 +52,7 @@ export default function Cotizador({
   async function copiar() {
     try {
       await navigator.clipboard.writeText(mensaje);
-      avisar("Mensaje copiado ✓");
+      avisar("Mensaje copiado");
     } catch {
       texto.current?.select();
       avisar("Copia el texto seleccionado");
@@ -112,7 +120,8 @@ export default function Cotizador({
           Necesito asesoría
         </label>
         <button className="cta">
-          {previo ? "Guardar cambios" : "Revisar solicitud →"}
+          <ClipboardList size={19} aria-hidden />
+          {previo ? "Guardar cambios" : "Revisar solicitud"}
         </button>
         {pedido.length > 0 && (
           <button type="button" id="back" onClick={() => editar(null)}>
@@ -129,7 +138,10 @@ export default function Cotizador({
         <div className="partida" key={i}>
           <p>{describir(p)}</p>
           <div className="line">
-            <button onClick={() => editar(i)}>Editar</button>
+            <button onClick={() => editar(i)}>
+              <Pencil size={16} aria-hidden />
+              Editar
+            </button>
             <button
               onClick={() => {
                 actualizar(pedido.filter((_, j) => j !== i));
@@ -137,13 +149,13 @@ export default function Cotizador({
                 if (pedido.length === 1) cerrar();
               }}
             >
-              Quitar
+              <Trash2 size={16} aria-hidden /> Quitar
             </button>
           </div>
         </div>
       ))}
       <button id="back" onClick={cerrar}>
-        + Agregar otro producto
+        <CirclePlus size={18} aria-hidden /> Agregar otro producto
       </button>
       <textarea
         id="summary"
@@ -154,6 +166,11 @@ export default function Cotizador({
       />
       <p>Copia el mensaje para WhatsApp. No se enviará automáticamente.</p>
       <button className="cta" onClick={copiar} aria-live="polite">
+        {estado === "Mensaje copiado" ? (
+          <Check aria-hidden size={18} />
+        ) : (
+          <Copy aria-hidden size={18} />
+        )}
         {estado}
       </button>
     </>

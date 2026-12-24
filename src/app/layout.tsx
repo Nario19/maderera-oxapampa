@@ -1,4 +1,4 @@
-import "@fontsource-variable/manrope";
+import "@fontsource-variable/dm-sans";
 import "./globals.css";
 export const metadata = {
   title: "Maderera Oxapampa · Huancayo",

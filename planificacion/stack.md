@@ -17,3 +17,4 @@
 Usar estado local para la solicitud. Compartir un catálogo único entre lista, zonas de imagen y formulario. Evaluar GSAP y Lucide solo si hacen falta al prototipar. Evitar instalar paquetes opcionales por adelantado.
 
 Conservar el archivo de bloqueo y usar `npm ci` en instalaciones limpias posteriores.
+La interfaz usa DM Sans Variable desde @fontsource-variable/dm-sans e iconos SVG de lucide-react.

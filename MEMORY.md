@@ -15,3 +15,4 @@ Registra decisiones importantes del usuario en orden cronológico. Conserva las 
 | D009 | 2026-12-23 | Alejar visualmente el taller y reservar la zona inferior para el título y los servicios según la captura anotada. | Mantener el fondo completo de D008 y alinear los puntos con la nueva panorámica. |
 | D010 | 2026-12-23 | Reservar la izquierda para el texto y colocar botones rellenos a su derecha. Sustituir los signos más por contornos blancos brillantes. | Al señalar o tocar cada objeto, iluminar su silueta y destacar el servicio correspondiente. |
 | D011 | 2026-12-23 | Aplicar el efecto Liquid Glass al panel que se abre al cotizar. | Usar vidrio translúcido en el formulario y el resumen de solicitud. |
+| D012 | 2026-12-23 | Renovar tipografía y botones, eliminar flechas pequeñas y emojis, y unificar los colores con la portada. | Usar iconos vectoriales y una paleta cálida coherente en toda la web. |

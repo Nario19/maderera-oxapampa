@@ -1,9 +1,21 @@
 "use client";
+import {
+  Layers,
+  DoorClosed,
+  PanelsTopLeft,
+  Armchair,
+  DraftingCompass,
+  MessageSquareText,
+  X,
+  CircleMinus,
+  CirclePlus,
+} from "lucide-react";
 import Image from "next/image";
 import { useRef, useState } from "react";
 import { productos } from "@/data/productos";
 import Cotizador, { type Partida } from "@/components/Cotizador";
 
+const iconos = [Layers, DoorClosed, PanelsTopLeft, Armchair, DraftingCompass];
 export default function Inicio() {
   const [activo, seleccionar] = useState(0);
   const [elegido, elegir] = useState(0);
@@ -99,24 +111,27 @@ export default function Inicio() {
                   "Cotizar mi proyecto",
                 ][activo]
               }{" "}
-              <span>↗</span>
+              <MessageSquareText size={19} aria-hidden />
             </button>
           </section>
           <div id="list">
-            {productos.map(({ nombre }, i) => (
-              <button
-                key={nombre}
-                className={"row" + (activo === i ? " active" : "")}
-                aria-label={"Cotizar " + nombre}
-                aria-current={activo === i ? "true" : undefined}
-                onPointerEnter={() => seleccionar(i)}
-                onFocus={() => seleccionar(i)}
-                onClick={() => abrir(i)}
-              >
-                {nombre}
-                <span aria-hidden="true">↗</span>
-              </button>
-            ))}
+            {productos.map(({ nombre }, i) => {
+              const Icono = iconos[i];
+              return (
+                <button
+                  key={nombre}
+                  className={"row" + (activo === i ? " active" : "")}
+                  aria-label={"Cotizar " + nombre}
+                  aria-current={activo === i ? "true" : undefined}
+                  onPointerEnter={() => seleccionar(i)}
+                  onFocus={() => seleccionar(i)}
+                  onClick={() => abrir(i)}
+                >
+                  <Icono aria-hidden />
+                  {nombre}
+                </button>
+              );
+            })}
           </div>
         </main>
       </div>
@@ -137,6 +152,8 @@ export default function Inicio() {
                 <path d={p.dibujo} />
               </svg>
               {p.nombre}
+              <CirclePlus className="expandir" aria-hidden />
+              <CircleMinus className="contraer" aria-hidden />
             </summary>
             <div className="ficha">
               <p>{p.descripcion}</p>
@@ -144,7 +161,8 @@ export default function Inicio() {
                 <small>Ejemplo de pedido</small>
                 <h3>{p.ejemplo}</h3>
                 <button onClick={() => abrir(i, p.ejemplo)}>
-                  Cotizar algo similar ↗
+                  <MessageSquareText size={18} aria-hidden /> Cotizar algo
+                  similar
                 </button>
               </div>
             </div>
@@ -186,13 +204,14 @@ export default function Inicio() {
             className="cta"
             onClick={() => abrir(pedido.length ? -1 : activo)}
           >
-            {pedido.length ? "Revisar solicitud" : "Solicitar cotización"} ↗
+            {pedido.length ? "Revisar solicitud" : "Solicitar cotización"}{" "}
+            <MessageSquareText size={20} aria-hidden />
           </button>
         </div>
       </section>
       <footer className="pie">
         <span>Maderera Oxapampa · Imagen conceptual del taller</span>
-        <a href="#inicio">Volver arriba ↑</a>
+        <a href="#inicio">Volver arriba</a>
       </footer>
       <dialog
         onPointerMove={(e) => {
@@ -218,7 +237,7 @@ export default function Inicio() {
             aria-label="Cerrar"
             onClick={() => modal.current?.close()}
           >
-            ×
+            <X size={19} aria-hidden />
           </button>
         </div>
         <Cotizador
