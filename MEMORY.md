@@ -11,3 +11,4 @@ Registra decisiones importantes del usuario en orden cronológico. Conserva las 
 | D005 | 2026-12-23 | Incluir la subida del proyecto a un repositorio Git en la planificación. | Prever la primera subida en S1. El proveedor, la URL y la visibilidad quedan por definir. |
 | D006 | 2026-12-23 | Usar el MVP HTML aprobado como base e iniciar el desarrollo. | Conservar mvp.html como referencia y trasladar su diseño e interacción a Next.js. |
 | D007 | 2026-12-23 | Usar el repositorio existente https://github.com/Nario19/maderera-oxapampa.git y subir el proyecto. | origin apunta a GitHub y main sigue a origin/main. |
+| D008 | 2026-12-23 | Usar la foto como fondo completo de la portada, navegación solo de texto sin fondo ni raya y tipografía minimalista. | Actualiza la composición del MVP de D006 y conserva la cotización desde el inicio. |

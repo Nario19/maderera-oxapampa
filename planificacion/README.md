@@ -10,7 +10,7 @@ Según el afiche, Empresa de Maderas Oxapampa S.A.C. opera en El Tambo, Huancayo
 
 ## Experiencia propuesta
 
-1. **Portada.** Combinar la fotografía cálida y el selector lateral de Casa Glicina con las zonas seleccionables del ejemplo de tenis. Usar verde bosque, carbón, marfil y acentos de roble. Mantener visible la acción «Cotizar».
+1. **Portada.** Usar una fotografía cálida a pantalla completa, navegación de texto sin fondo ni línea y tipografía minimalista. Combinar puntos interactivos con el selector inferior. Usar verde bosque, carbón, marfil y acentos de roble. Mantener visible la acción «Cotizar».
 2. **Selección.** Sincronizar la zona de la imagen con una lista accesible. El cursor anticipa la selección. Un clic, un toque o el teclado la confirman. En móvil, abrir el formulario desde abajo.
 3. **Solicitud.** Pedir cantidad y datos según la categoría. Ofrecer «Necesito asesoría» cuando falten medidas. Permitir revisar, editar y añadir productos antes de abrir WhatsApp con el texto preparado. El cliente decide cuándo enviarlo.
 4. **Contenido complementario.** Mostrar catálogo, historia, trabajos reales y contacto. Los accesos desde productos y proyectos deben abrir el mismo cotizador con la categoría seleccionada.

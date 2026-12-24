@@ -59,51 +59,34 @@ export default function Inicio() {
     <>
       <div className="portada" id="inicio">
         <header>
-          <div className="brand">
-            <svg
-              width="44"
-              height="48"
-              viewBox="0 0 44 48"
-              fill="none"
-              stroke="#edcd99"
-              strokeWidth="2"
-            >
-              <path d="M2 24 22 4l20 20M4 29 22 11l18 18M8 26v16h28V26M17 42V29h10v13M8 30h9m10 0h9M8 35h9m10 0h9" />
-            </svg>
-            <div>
-              <small>Maderera</small>Oxapampa
-            </div>
-          </div>
+          <a href="#inicio" className="brand">
+            Maderera <strong>Oxapampa</strong>
+          </a>
           <nav>
             <a href="#productos">Productos</a>
             <a href="#nosotros">Nosotros</a>
             <a href="#contacto">Contacto</a>
             <button
-              className="pill"
+              className="cotizar"
               onClick={() => abrir(pedido.length ? -1 : activo)}
             >
-              {pedido.length
-                ? "Solicitud (" + pedido.length + ")"
-                : "Cotizar ↗"}
+              {pedido.length ? "Solicitud (" + pedido.length + ")" : "Cotizar"}
             </button>
           </nav>
         </header>
         <main>
           <div className="scene">
-            <Image
-              src="/images/taller.webp"
-              width={1536}
-              height={1024}
-              preload
-              unoptimized
-              alt="Escena conceptual del taller de madera"
-              style={{
-                transform: "scale(1.035)",
-                transformOrigin:
-                  productos[activo].x + "% " + productos[activo].y + "%",
-              }}
-            />
-            {opciones(true)}
+            <div className="foto">
+              <Image
+                src="/images/taller.webp"
+                width={1536}
+                height={1024}
+                preload
+                unoptimized
+                alt="Escena conceptual del taller de madera"
+              />
+              {opciones(true)}
+            </div>
           </div>
           <section>
             <div className="label">Huancayo · Desde 1992</div>
@@ -112,11 +95,7 @@ export default function Inicio() {
               <br />
               <em>tu proyecto.</em>
             </h1>
-            <p>
-              Elige un producto en la imagen o en la lista para solicitar tu
-              cotización.
-            </p>
-            <div id="list">{opciones(false)}</div>
+
             <button className="cta" onClick={() => abrir()}>
               {
                 [
@@ -130,11 +109,8 @@ export default function Inicio() {
               <span>↗</span>
             </button>
           </section>
+          <div id="list">{opciones(false)}</div>
         </main>
-        <div className="franja">
-          <span>El Tambo · Huancayo, Perú</span>
-          <a href="#productos">Explorar productos ↓</a>
-        </div>
       </div>
       <section id="productos" className="catalogo">
         <div className="label">Catálogo</div>
