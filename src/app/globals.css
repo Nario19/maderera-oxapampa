@@ -73,7 +73,7 @@ main {
   flex-direction: column;
   justify-content: flex-end;
   padding: 120px 5% 3vh;
-  gap: clamp(38px, 6vh, 84px);
+  gap: clamp(22px, 3vh, 48px);
   background: #251a11;
 }
 .scene {
@@ -88,8 +88,8 @@ main {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  width: max(100cqw, 150cqh);
-  aspect-ratio: 3/2;
+  width: max(123cqw, 210cqh);
+  aspect-ratio: 2/1;
 }
 .foto img {
   width: 100%;
@@ -115,11 +115,11 @@ main {
     linear-gradient(
       #090805a6,
       transparent 23%,
-      transparent 48%,
+      transparent 57%,
       #0f0f0bbb 85%,
       #090805e8
     ),
-    radial-gradient(ellipse at left bottom, #100c08ed, transparent 66%);
+    radial-gradient(ellipse at left bottom, #100c08ed, transparent 55%);
 }
 .dot {
   pointer-events: auto;
@@ -187,7 +187,8 @@ h2 {
   margin: 20px 0 28px;
 }
 h1 {
-  font-size: clamp(58px, min(6.1vw, 9vh), 110px);
+  font-size: clamp(44px, min(4.1vw, 6.7vh), 86px);
+  margin: 14px 0 20px;
 }
 em {
   font-style: normal;
@@ -326,14 +327,16 @@ main .cta {
     font-size: 10px;
   }
   .foto {
-    left: 60%;
+    top: 40%;
+    width: 240cqh;
+    left: 56%;
   }
   .dot[data-i="1"],
   .dot[data-i="2"] {
     display: none;
   }
   .dot[data-i="0"] {
-    top: 33% !important;
+    top: 45% !important;
   }
   main {
     min-height: max(100svh, 740px);
@@ -344,7 +347,7 @@ main .cta {
 }
 @media (max-aspect-ratio: 1/2) {
   .foto {
-    left: 67%;
+    left: 60%;
   }
 }
 @media (prefers-reduced-motion: reduce) {

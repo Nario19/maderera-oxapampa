@@ -78,9 +78,9 @@ export default function Inicio() {
           <div className="scene">
             <div className="foto">
               <Image
-                src="/images/taller.webp"
-                width={1536}
-                height={1024}
+                src="/images/taller-panoramico.webp"
+                width={1774}
+                height={887}
                 preload
                 unoptimized
                 alt="Escena conceptual del taller de madera"

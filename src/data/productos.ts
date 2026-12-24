@@ -2,8 +2,8 @@ export const productos = [
   {
     nombre: "Maderas",
     detalle: "Especie y medidas (cm)",
-    x: 39,
-    y: 40,
+    x: 43,
+    y: 46,
     descripcion:
       "Madera natural y procesada para obra o carpintería. Indica la especie, el largo, el ancho y el espesor de las piezas.",
     ejemplo: "Tablones para una mesa de comedor",
@@ -13,8 +13,8 @@ export const productos = [
   {
     nombre: "Puertas",
     detalle: "Modelo, ancho y alto (cm)",
-    x: 20,
-    y: 34,
+    x: 34,
+    y: 43,
     descripcion:
       "Puertas en distintos modelos. Para empezar, cuéntanos dónde irá la puerta y cuánto mide el espacio disponible.",
     ejemplo: "Puerta de ingreso con paneles",
@@ -29,14 +29,14 @@ export const productos = [
     dibujo:
       "M4 51 50 17l46 34H4l46-27 46 27M50 24v27M25 39v12l25-16 25 16V39M4 51v6h92v-6M4 66h92M4 63v6M96 63v6",
     detalle: "Tipo, área (m²) o medidas (m)",
-    x: 78,
-    y: 32,
+    x: 68,
+    y: 43,
   },
   {
     nombre: "Sillas y mobiliario",
     detalle: "Modelo y acabado",
-    x: 65,
-    y: 55,
+    x: 55,
+    y: 61,
     descripcion:
       "Sillas y mobiliario escolar. Indica la cantidad, quiénes usarán los muebles y el acabado que prefieres.",
     ejemplo: "Sillas de madera para un aula",
@@ -51,7 +51,7 @@ export const productos = [
     dibujo:
       "M13 21 64 9l23 10v43L36 75 13 64zM13 21l23 10 51-12M36 31v44M61 25v44M36 46l51-12M36 60l51-12M13 35l23 11M13 49l23 11",
     detalle: "Descripción y medidas (cm)",
-    x: 88,
-    y: 54,
+    x: 68,
+    y: 56,
   },
 ];
