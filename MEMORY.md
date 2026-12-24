@@ -13,3 +13,4 @@ Registra decisiones importantes del usuario en orden cronológico. Conserva las 
 | D007 | 2026-12-23 | Usar el repositorio existente https://github.com/Nario19/maderera-oxapampa.git y subir el proyecto. | origin apunta a GitHub y main sigue a origin/main. |
 | D008 | 2026-12-23 | Usar la foto como fondo completo de la portada, navegación solo de texto sin fondo ni raya y tipografía minimalista. | Actualiza la composición del MVP de D006 y conserva la cotización desde el inicio. |
 | D009 | 2026-12-23 | Alejar visualmente el taller y reservar la zona inferior para el título y los servicios según la captura anotada. | Mantener el fondo completo de D008 y alinear los puntos con la nueva panorámica. |
+| D010 | 2026-12-23 | Reservar la izquierda para el texto y colocar botones rellenos a su derecha. Sustituir los signos más por contornos blancos brillantes. | Al señalar o tocar cada objeto, iluminar su silueta y destacar el servicio correspondiente. |

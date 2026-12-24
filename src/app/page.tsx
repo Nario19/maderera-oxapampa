@@ -18,43 +18,6 @@ export default function Inicio() {
     usarEjemplo(referencia);
     modal.current?.showModal();
   }
-  function opciones(escena: boolean) {
-    return productos.map(({ nombre, x, y }, i) => (
-      <button
-        key={nombre}
-        data-i={i}
-        className={(escena ? "dot" : "row") + (activo === i ? " active" : "")}
-        style={escena ? { left: x + "%", top: y + "%" } : undefined}
-        onMouseEnter={() => seleccionar(i)}
-        onFocus={() => seleccionar(i)}
-        onClick={() => abrir(i)}
-        aria-label={"Cotizar " + nombre}
-      >
-        {escena ? (
-          <>
-            +
-            <span>
-              {
-                [
-                  "Maderas",
-                  "Puertas",
-                  "Machihembrados",
-                  "Mobiliario",
-                  "A medida",
-                ][i]
-              }
-            </span>
-          </>
-        ) : (
-          <>
-            <small>0{i + 1}</small>
-            {nombre}
-            <b>↗</b>
-          </>
-        )}
-      </button>
-    ));
-  }
   return (
     <>
       <div className="portada" id="inicio">
@@ -85,7 +48,37 @@ export default function Inicio() {
                 unoptimized
                 alt="Escena conceptual del taller de madera"
               />
-              {opciones(true)}
+              <svg
+                className="zonas"
+                viewBox="-219 -103 2343 1171.5"
+                aria-hidden="true"
+                onPointerMove={(e) => {
+                  if (e.pointerType !== "touch") return;
+                  const zona = document.elementFromPoint(e.clientX, e.clientY);
+                  const id = zona?.getAttribute("data-servicio");
+                  if (id != null) seleccionar(Number(id));
+                }}
+              >
+                {productos.map(({ nombre, contorno }, i) => (
+                  <path
+                    key={nombre}
+                    data-servicio={i}
+                    d={contorno}
+                    fillRule="evenodd"
+                    vectorEffect="non-scaling-stroke"
+                    className={activo === i ? "iluminado" : ""}
+                    onPointerEnter={() => seleccionar(i)}
+                    onPointerDown={() => seleccionar(i)}
+                    onClick={(e) => {
+                      if (
+                        e.nativeEvent instanceof PointerEvent &&
+                        e.nativeEvent.pointerType === "mouse"
+                      )
+                        abrir(i);
+                    }}
+                  />
+                ))}
+              </svg>
             </div>
           </div>
           <section>
@@ -109,7 +102,22 @@ export default function Inicio() {
               <span>↗</span>
             </button>
           </section>
-          <div id="list">{opciones(false)}</div>
+          <div id="list">
+            {productos.map(({ nombre }, i) => (
+              <button
+                key={nombre}
+                className={"row" + (activo === i ? " active" : "")}
+                aria-label={"Cotizar " + nombre}
+                aria-current={activo === i ? "true" : undefined}
+                onPointerEnter={() => seleccionar(i)}
+                onFocus={() => seleccionar(i)}
+                onClick={() => abrir(i)}
+              >
+                {nombre}
+                <span aria-hidden="true">↗</span>
+              </button>
+            ))}
+          </div>
         </main>
       </div>
       <section id="productos" className="catalogo">
