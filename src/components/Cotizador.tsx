@@ -74,24 +74,26 @@ export default function Cotizador({
         }}
       >
         <h2>{nombre}</h2>
-        <label>
-          Cantidad
-          <input
-            name="cantidad"
-            type="number"
-            min="1"
-            required
-            defaultValue={previo?.cantidad ?? 1}
-          />
-        </label>
-        <label>
-          Unidad
-          <select name="unidad" defaultValue={previo?.unidad}>
-            {unidades.map((u) => (
-              <option key={u}>{u}</option>
-            ))}
-          </select>
-        </label>
+        <div className="medidas">
+          <label>
+            Cantidad
+            <input
+              name="cantidad"
+              type="number"
+              min="1"
+              required
+              defaultValue={previo?.cantidad ?? 1}
+            />
+          </label>
+          <label>
+            Unidad
+            <select name="unidad" defaultValue={previo?.unidad}>
+              {unidades.map((u) => (
+                <option key={u}>{u}</option>
+              ))}
+            </select>
+          </label>
+        </div>
         <label>
           {detalle} (opcional)
           <textarea

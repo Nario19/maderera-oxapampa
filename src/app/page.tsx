@@ -194,7 +194,23 @@ export default function Inicio() {
         <span>Maderera Oxapampa · Imagen conceptual del taller</span>
         <a href="#inicio">Volver arriba ↑</a>
       </footer>
-      <dialog ref={modal} aria-label="Cotización">
+      <dialog
+        onPointerMove={(e) => {
+          if (
+            e.pointerType !== "mouse" ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          )
+            return;
+          const panel = e.currentTarget;
+          const rect = panel.getBoundingClientRect();
+          panel.style.setProperty(
+            "--brillo",
+            Math.round(((e.clientX - rect.left) / rect.width) * 100) + "%",
+          );
+        }}
+        ref={modal}
+        aria-label="Cotización"
+      >
         <div className="line">
           <span className="label">Maderera Oxapampa</span>
           <button
