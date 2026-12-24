@@ -2,7 +2,7 @@
 
 **Control de versiones** — Git con repositorio remoto. El [sprint 1](sprints.md) incluye la configuración y la primera subida.
 
-**Confirmado por el usuario** — Next.js. Instalado el 2026-12-23 con Next.js 16.5.3, React 19.3.1, Node 24.16.0, npm 11.13.0, TypeScript 5.9.3, Tailwind 4.3.3 y Prettier 3.10.3. ESLint 9.39.5 se usa temporalmente por compatibilidad con los complementos de React. Est? fuera de soporte.
+**Confirmado por el usuario** — Next.js. Instalado el 2026-12-23 con Next.js 16.5.3, React 19.3.1, Node 24.16.0, npm 11.13.0, TypeScript 5.9.3, Tailwind 4.3.3 y Prettier 3.10.3. ESLint 9.39.5 se usa temporalmente por compatibilidad con los complementos de React. Está fuera de soporte.
 
 | Propuesta | Uso |
 | --- | --- |

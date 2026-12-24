@@ -334,3 +334,21 @@ button {
     border-radius: 16px 16px 0 0;
   }
 }
+select {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  background: #0e211b;
+  color: inherit;
+  border: 1px solid #ffffff52;
+  font: inherit;
+}
+.partida {
+  border-bottom: 1px solid #ffffff35;
+  padding-bottom: 10px;
+}
+.partida p {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}

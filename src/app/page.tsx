@@ -2,16 +2,19 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 import { productos } from "@/data/productos";
-import Cotizador from "@/components/Cotizador";
+import Cotizador, { type Partida } from "@/components/Cotizador";
 
 export default function Inicio() {
   const [activo, seleccionar] = useState(0);
   const [elegido, elegir] = useState(0);
+  const [pedido, actualizar] = useState<Partida[]>([]);
+  const [sesion, iniciar] = useState(0);
   const [info, mostrarInfo] = useState(false);
   const modal = useRef<HTMLDialogElement>(null);
   function abrir(i = activo, nosotros = false) {
-    seleccionar(i);
+    if (i >= 0) seleccionar(i);
     elegir(i);
+    iniciar((n) => n + 1);
     mostrarInfo(nosotros);
     modal.current?.showModal();
   }
@@ -79,8 +82,11 @@ export default function Inicio() {
             Productos
           </button>
           <button onClick={() => abrir(activo, true)}>Nosotros</button>
-          <button className="pill" onClick={() => abrir()}>
-            Cotizar ↗
+          <button
+            className="pill"
+            onClick={() => abrir(pedido.length ? -1 : activo)}
+          >
+            {pedido.length ? "Solicitud (" + pedido.length + ")" : "Cotizar ↗"}
           </button>
         </nav>
       </header>
@@ -163,7 +169,13 @@ export default function Inicio() {
           </>
         ) : null}
         <div hidden={info}>
-          <Cotizador key={elegido} producto={elegido} />
+          <Cotizador
+            key={sesion}
+            producto={elegido}
+            pedido={pedido}
+            actualizar={actualizar}
+            cerrar={() => modal.current?.close()}
+          />
         </div>
       </dialog>
     </>

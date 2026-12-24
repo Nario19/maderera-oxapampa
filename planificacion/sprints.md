@@ -22,16 +22,16 @@ npx.cmd create-next-app@latest oxapampa-base --ts --tailwind --eslint --app --sr
 - [x] Ejecutar `npm.cmd ci`, registrar versiones con `npm.cmd ls --depth=0` y comprobar `npm.cmd run dev`. Detener el servidor antes de compilar.
 - [x] Ejecutar `npm.cmd run lint`, `npx.cmd tsc --noEmit` y `npm.cmd run build`. Retirar la carpeta temporal tras verificar que solo contiene archivos generados ya integrados o reproducibles.
 
-2026-12-23 ? Base local verificada con npm ci, dev, lint, tsc y build. Pendiente el remoto.
+2026-12-23 · Base local verificada con npm ci, dev, lint, tsc y build. Subida inicial verificada en origin/main con el commit 85c96a5.
 
 ### Primera subida a Git
 
 - [x] Comprobar `git --version` y `git rev-parse --show-toplevel`. Si la carpeta no pertenece a ningún repositorio, ejecutar `git init -b main` en la raíz.
 - [x] Revisar `.gitignore`. Excluir `.env*`, credenciales, `node_modules/`, `.next/` y `oxapampa-base/`. Conservar el bloqueo de npm, la planificación, las reglas, la memoria y las skills.
-- [ ] Revisar `git status --short`, preparar los archivos del proyecto con `git add -- <rutas-revisadas>`, comprobar `git diff --cached` y ejecutar `git commit -m "chore: iniciar Next.js y documentar el proyecto"`.
-- [ ] Confirmar proveedor, URL, visibilidad y autorización de subida. Revisar `git remote -v`. Si falta el remoto, usar `git remote add origin <URL-confirmada>`. Sustituir los marcadores entre ángulos antes de ejecutar los comandos.
-- [ ] Consultar `git ls-remote origin`. Para un remoto vacío, ejecutar `git push -u origin main`. Si tiene historial, ejecutar `git fetch origin` y revisar ramas e historial antes de integrar cambios. Evitar sobrescribir trabajo remoto.
-- [ ] Comparar `git rev-parse HEAD` con el hash de `git ls-remote origin refs/heads/main` para la rama propuesta. Registrar la rama efectiva y el commit verificado.
+- [x] Revisar `git status --short`, preparar los archivos del proyecto con `git add -- <rutas-revisadas>`, comprobar `git diff --cached` y ejecutar `git commit -m "chore: iniciar Next.js y documentar el proyecto"`.
+- [x] Usar el repositorio de GitHub indicado por el usuario, conservando su visibilidad. Revisar `git remote -v`. Si falta el remoto, usar `git remote add origin <URL-confirmada>`. Sustituir los marcadores entre ángulos antes de ejecutar los comandos.
+- [x] Consultar `git ls-remote origin`. Para un remoto vacío, ejecutar `git push -u origin main`. Si tiene historial, ejecutar `git fetch origin` y revisar ramas e historial antes de integrar cambios. Evitar sobrescribir trabajo remoto.
+- [x] Comparar `git rev-parse HEAD` con el hash de `git ls-remote origin refs/heads/main` para la rama propuesta. Registrar la rama efectiva y el commit verificado.
 
 **Cierre** — La raíz sirve la portada local, las tres comprobaciones pasan, se conserva la documentación y el commit está verificado en el remoto. Si falta el destino, dejar la subida pendiente y continuar con el desarrollo local.
 
@@ -43,7 +43,7 @@ npx.cmd create-next-app@latest oxapampa-base --ts --tailwind --eslint --app --sr
 
 **Cierre** — A 360 y 1440 px se puede leer el titular y acceder a «Cotizar» sin desplazamiento horizontal.
 
-2026-12-23 ? Portada del MVP implementada sin desborde a 360 y 1440 px.
+2026-12-23 · Portada del MVP implementada sin desborde a 360 y 1440 px.
 
 ## S3 · Selección interactiva
 
@@ -53,15 +53,17 @@ npx.cmd create-next-app@latest oxapampa-base --ts --tailwind --eslint --app --sr
 
 **Cierre** — Cada acceso selecciona la familia correcta y cerrar el panel devuelve el foco al origen.
 
-2026-12-23 ? Probados los diez accesos con teclado y tacto, retorno del foco, movimiento reducido y lista sin foto.
+2026-12-23 · Probados los diez accesos con teclado y tacto, retorno del foco, movimiento reducido y lista sin foto.
 
 ## S4 · Cotización desde el inicio
 
-- [ ] Crear campos por familia, validar cantidades positivas y unidades, e incorporar la opción de asesoría.
-- [ ] Permitir agregar, editar y quitar productos. Mostrar un resumen antes de salir.
+- [x] Crear campos por familia, validar cantidades positivas y unidades, e incorporar la opción de asesoría.
+- [x] Permitir agregar, editar y quitar productos. Mostrar un resumen antes de salir.
 - [ ] Construir el mensaje y verificar tildes, saltos de línea y medidas con datos ficticios. Activar el enlace solo con canal y destino confirmados.
 
 **Cierre** — Probar una puerta, una solicitud mixta y una consulta sin medidas. Verificar el destinatario y el texto sin enviar mensajes reales.
+
+2026-12-23 · Solicitud mixta verificada a 360 y 1440 px con edición, eliminación, asesoría y validación de cantidad. El resumen conserva las tildes, medidas y saltos de línea. Falta confirmar el destino de WhatsApp. El pedido se conserva hasta recargar la página.
 
 ## S5 · Contenido y contacto
 
