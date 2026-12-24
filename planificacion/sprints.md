@@ -82,3 +82,6 @@ npx.cmd create-next-app@latest oxapampa-base --ts --tailwind --eslint --app --sr
 - [ ] Con autorización de publicación, desplegar y verificar navegación, imágenes y enlace de cotización en producción.
 
 **Cierre** — Registrar URL, resultados y pendientes. Si solo existe una vista previa, dejar la publicación pendiente.
+
+### Comprobación responsive transversal
+2026-12-23 · D013. Pasaron lint, build y las 12 pruebas de npm run test:responsive en Edge con 11 tamaños simulados de 320 a 2560 px y giro de pantalla con formulario abierto. Se revisaron capturas móviles y de tablet. Sin pruebas en dispositivos físicos. Repetir en cada cambio de interfaz y ampliar la cobertura con las secciones nuevas.

@@ -43,3 +43,5 @@ next-env.d.ts
 /oxapampa-base/
 *.key
 .npmrc
+/test-results/
+/playwright-report/
